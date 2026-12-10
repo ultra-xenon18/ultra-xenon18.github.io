@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水多多传媒_内容营销与品牌传播_短视频与全案策划</title>
+<meta name="description" content="水多多传媒专注品牌内容营销与传播全案，提供短视频制作、内容策划、直播运营、品牌公关与新媒体代运营服务，助力品牌稳定获得长效增长。">
+<meta name="keywords" content="水多多传媒,内容营销,品牌传播,短视频制作,直播运营,新媒体代运营">
+<meta name="author" content="水多多传媒">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="水多多传媒_内容营销与品牌传播_短视频与全案策划">
+<meta property="og:description" content="水多多传媒专注品牌内容营销与传播全案，提供短视频制作、内容策划、直播运营、品牌公关与新媒体代运营服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#0f6f8f;
+    --brand-deep:#0a4b60;
+    --brand-light:#3fa8c9;
+    --accent:#f2704a;
+    --accent-soft:#fdece5;
+    --ink:#16303a;
+    --ink-soft:#456370;
+    --line:#d8e4e9;
+    --bg:#f4f9fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(15,111,143,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);outline:none;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.5px;}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--brand-deep);letter-spacing:1px;}
+  .logo .mark{
+    width:34px;height:34px;border-radius:11px;
+    background:linear-gradient(140deg,var(--brand) 0%,var(--brand-light) 55%,var(--accent) 130%);
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;flex:0 0 auto;
+  }
+  nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;align-items:center;}
+  nav.main a{
+    display:block;padding:.42rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+    transition:background .25s,color .25s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--accent);}
+  nav.main a:active{transform:translateY(1px);}
+  .nav-cta{
+    background:var(--brand);color:#fff!important;border-radius:999px;padding:.5rem 1.1rem;
+    font-size:.92rem;font-weight:600;transition:background .25s,box-shadow .25s;
+  }
+  .nav-cta:hover,.nav-cta:focus-visible{background:var(--brand-deep);color:#fff!important;box-shadow:var(--shadow);}
+  .burger{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    width:44px;height:40px;cursor:pointer;padding:0;color:var(--brand-deep);
+  }
+  .burger span{display:block;width:20px;height:2px;background:currentColor;margin:4px auto;transition:transform .3s,opacity .3s;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(115deg,var(--brand-deep) 0%,var(--brand) 58%,var(--brand-light) 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;min-width:320px;min-height:320px;
+    background:radial-gradient(circle at 40% 40%,rgba(242,112,74,.42),rgba(242,112,74,0) 68%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+    align-items:center;padding:4.2rem 0 4.6rem;
+  }
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);color:#fff;font-weight:800;margin-bottom:.5em;}
+  .hero h1 em{font-style:normal;color:#ffd9c9;}
+  .hero p{color:rgba(255,255,255,.88);font-size:1.02rem;max-width:36em;}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 1.5rem;}
+  .hero-tags span{
+    font-size:.82rem;padding:.3rem .8rem;border-radius:999px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eaf7fb;
+  }
+  .btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s;
+  }
+  .btn:active{transform:translateY(1px) scale(.99);}
+  .btn-primary{background:var(--accent);color:#fff;}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#e05f39;color:#fff;box-shadow:0 10px 24px rgba(242,112,74,.35);}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);color:#fff;}
+  .hero-figure{
+    border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(3,35,45,.35);
+    border:1px solid rgba(255,255,255,.25);aspect-ratio:16/11;
+  }
+  .hero-figure img{width:100%;height:100%;object-fit:cover;}
+
+  /* stats */
+  .stats{background:var(--card);border-bottom:1px solid var(--line);}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+  .stat{text-align:center;padding:.4rem .3rem;border-right:1px dashed var(--line);}
+  .stat:last-child{border-right:0;}
+  .stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand);letter-spacing:.5px;}
+  .stat small{color:var(--ink-soft);font-size:.85rem;}
+
+  /* sections */
+  section.block{padding:3.6rem 0;}
+  .sec-head{max-width:44em;margin-bottom:2rem;}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+    color:var(--accent);font-weight:700;background:var(--accent-soft);
+    padding:.22rem .7rem;border-radius:6px;margin-bottom:.7rem;
+  }
+  .sec-head p{margin-bottom:0;}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;}
+  .about-card{
+    background:var(--card);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);
+    border:1px solid var(--line);
+  }
+  .about-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem;}
+  .about-list li{display:flex;gap:.65rem;align-items:flex-start;color:var(--ink-soft);font-size:.95rem;}
+  .about-list li::before{
+    content:"◆";color:var(--brand-light);font-size:.7rem;line-height:1.9;flex:0 0 auto;
+  }
+  .about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .about-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+  /* services */
+  .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .service{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem 1.3rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+  }
+  .service:hover,.service:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+  .service .ico{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:.9rem;
+    background:linear-gradient(140deg,var(--brand) 0%,var(--brand-light) 100%);color:#fff;font-weight:700;
+  }
+  .service:nth-child(2) .ico{background:linear-gradient(140deg,#e05f39,#f2906f);}
+  .service:nth-child(4) .ico{background:linear-gradient(140deg,#2c8b76,#57b8a2);}
+  .service:nth-child(5) .ico{background:linear-gradient(140deg,#7a5cc4,#a58ae0);}
+  .service:nth-child(6) .ico{background:linear-gradient(140deg,#b3762a,#dda659);}
+  .service h3{margin-bottom:.35em;}
+  .service p{font-size:.92rem;margin-bottom:0;}
+
+  /* cases with filter */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+  .chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+    transition:all .22s;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .case{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+  }
+  .case:hover,.case:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .case .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;}
+  .case .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .case:hover .thumb img{transform:scale(1.05);}
+  .case .tag{
+    position:absolute;left:.8rem;top:.8rem;background:rgba(15,111,143,.92);color:#fff;
+    font-size:.75rem;padding:.22rem .65rem;border-radius:999px;letter-spacing:.5px;
+  }
+  .case .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+  .case h3{font-size:1.02rem;margin-bottom:0;}
+  .case p{font-size:.88rem;margin-bottom:0;}
+  .case .meta{margin-top:auto;padding-top:.6rem;font-size:.78rem;color:#7c95a0;display:flex;justify-content:space-between;gap:.5rem;}
+  .no-result{
+    display:none;text-align:center;padding:2rem 1rem;color:var(--ink-soft);
+    background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .no-result.show{display:block;}
+
+  /* insights / news */
+  .news-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;}
+  .news-main{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  .news-main img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+  .news-main .body{padding:1.4rem 1.5rem 1.5rem;}
+  .news-side{display:grid;gap:1rem;}
+  .news-item{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1rem 1.1rem;transition:border-color .25s,transform .25s;
+  }
+  .news-item:hover,.news-item:focus-within{border-color:var(--brand-light);transform:translateX(3px);}
+  .news-item h3{font-size:.98rem;margin-bottom:.25em;}
+  .news-item p{font-size:.86rem;margin-bottom:.3em;}
+  .news-item time{font-size:.76rem;color:#7c95a0;}
+
+  /* team + interactions */
+  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .member{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:box-shadow .28s,transform .28s;
+  }
+  .member:hover,.member:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .member img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .member .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.35rem;flex:1;}
+  .member h3{font-size:1.02rem;margin-bottom:0;}
+  .member .role{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.5px;}
+  .member p{font-size:.86rem;margin-bottom:.4rem;}
+  .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem;}
+  .act{
+    display:inline-flex;align-items:center;gap:.32rem;font-size:.8rem;border-radius:999px;
+    border:1px solid var(--line);background:#fbfdfe;color:var(--ink-soft);padding:.3rem .72rem;cursor:pointer;
+    transition:all .2s;
+  }
+  .act:hover{border-color:var(--brand-light);color:var(--brand);}
+  .act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600;}
+  .act:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px;}
+
+  /* faq */
+  .faq{max-width:900px;margin:0 auto;}
+  .faq-item{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;font:inherit;font-weight:600;
+    color:var(--ink);padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+    transition:color .2s,background .2s;
+  }
+  .faq-q:hover{color:var(--brand);background:#f8fcfe;}
+  .faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px;}
+  .faq-q .sign{font-size:1.2rem;color:var(--brand);flex:0 0 auto;transition:transform .3s;}
+  .faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+  .faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.92rem;}
+
+  /* contact */
+  .contact{
+    background:linear-gradient(120deg,var(--brand-deep) 0%,var(--brand) 100%);
+    color:#fff;border-radius:24px;padding:2.6rem 2.2rem;display:grid;
+    grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  }
+  .contact h2{color:#fff;}
+  .contact p{color:rgba(255,255,255,.85);}
+  .contact-form{display:grid;gap:.7rem;background:rgba(255,255,255,.1);padding:1.2rem;border-radius:16px;border:1px solid rgba(255,255,255,.25);}
+  .contact-form label{font-size:.82rem;color:rgba(255,255,255,.9);}
+  .contact-form input{
+    width:100%;padding:.62rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.94);color:var(--ink);font:inherit;font-size:.9rem;
+  }
+  .contact-form input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+  .contact-form .btn-primary{width:100%;margin-top:.2rem;}
+  .form-tip{font-size:.8rem;color:#ffd9c9;min-height:1.2em;margin:0;}
+
+  /* footer */
+  footer.site{
+    background:#0d2a34;color:#a9c3cd;padding:2.6rem 0 1.6rem;margin-top:3rem;font-size:.88rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.3fr .9fr .9fr;gap:1.8rem;}
+  footer.site h3{color:#e6f3f7;font-size:1rem;margin-bottom:.7em;}
+  footer.site a{color:#a9c3cd;}
+  footer.site a:hover,footer.site a:focus-visible{color:#ffd9c9;}
+  .foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7fa1ad;
+  }
+
+  /* floating */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+    opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,background .25s;z-index:70;
+  }
+  #toTop.show{opacity:1;visibility:visible;}
+  #toTop:hover{background:var(--brand-deep);}
+  #toTop:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+    background:rgba(13,42,52,.96);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.86rem;
+    opacity:0;visibility:hidden;transition:all .32s;z-index:80;max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(10,32,40,.62);display:none;place-items:center;z-index:90;padding:1rem;
+  }
+  .modal.open{display:grid;}
+  .modal-card{
+    background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.5rem 1.4rem;position:relative;
+    box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .28s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal-card h3{margin-bottom:.4em;}
+  .modal-card p{font-size:.9rem;margin-bottom:.4em;}
+  .modal-close{
+    position:absolute;right:.8rem;top:.7rem;border:0;background:#eef5f8;color:var(--ink-soft);
+    width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:.9rem;
+  }
+  .modal-close:hover{background:var(--accent-soft);color:var(--accent);}
+  .modal-meta{list-style:none;padding:0;margin:.6rem 0 0;display:grid;gap:.3rem;font-size:.86rem;color:var(--ink-soft);}
+  .modal-meta b{color:var(--ink);}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+    .hero-figure{order:-1;max-width:560px;}
+    .about-grid,.news-grid,.contact{grid-template-columns:1fr;}
+    .service-grid,.case-grid,.team-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .contact{padding:2rem 1.5rem;}
+  }
+  @media (max-width:768px){
+    nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 30px rgba(15,111,143,.12);display:none;padding:.6rem 4vw 1rem;}
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+    nav.main a{padding:.7rem .8rem;border-radius:10px;}
+    .nav-cta{text-align:center;margin-top:.4rem;}
+    .burger{display:block;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:.6rem;}
+    .stat{border-right:0;border-bottom:1px dashed var(--line);padding:.7rem .2rem;}
+    .stat:nth-child(3),.stat:nth-child(4){border-bottom:0;}
+    .service-grid,.case-grid,.team-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    section.block{padding:2.6rem 0;}
+    .toast{bottom:5rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="水多多传媒首页">
+      <span class="mark" aria-hidden="true">水</span>
+      水多多传媒
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#cases">项目案例</a></li>
+        <li><a href="#insights">行业洞察</a></li>
+        <li><a href="#team">主创团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">合作咨询</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-controls="mainNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">水多多传媒，让品牌内容<em>持续生长</em></h1>
+        <p>水多多传媒是一家聚焦内容营销与品牌传播的综合型传媒机构，以短视频制作、内容策划、直播运营与新媒体代运营为核心能力，为消费、文旅、科技与生活方式品牌提供从策略到落地的一体化传播方案。</p>
+        <div class="hero-tags">
+          <span>品牌全案策划</span>
+          <span>短视频内容制作</span>
+          <span>直播电商运营</span>
+          <span>新媒体代运营</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">预约品牌诊断</a>
+          <a class="btn btn-ghost" href="#cases">查看项目案例</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1100&q=70" alt="水多多传媒内容创作团队在开放式办公区讨论短视频脚本与品牌传播方案" loading="eager" width="1100" height="756">
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats" aria-label="水多多传媒关键数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>260+</b><small>服务品牌与项目</small></div>
+      <div class="stat"><b>1.8亿</b><small>年度内容播放量</small></div>
+      <div class="stat"><b>36人</b><small>策划与制作团队</small></div>
+      <div class="stat"><b>9年</b><small>内容营销深耕经验</small></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="block" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">关于水多多传媒</h2>
+        <p>水多多传媒相信，好的品牌传播不是一次性的声量爆发，而是内容、渠道与用户关系之间的长期积累。我们以内容为起点，把品牌想说的话变成用户愿意看、愿意分享的内容。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>一支以内容为核心的传播团队</h3>
+          <p>水多多传媒成立于内容行业快速迭代的阶段，团队成员来自广告、影视、互联网平台与电商运营等不同领域。我们把策略、创意、拍摄、剪辑、投放与复盘放在同一条工作流里，减少沟通损耗，让品牌方能够清楚看到每一个环节的进度与产出。</p>
+          <ul class="about-list">
+            <li>策略先行：从品牌定位与人群洞察出发，确定内容主线与传播节奏。</li>
+            <li>内容为骨：短视频、图文、直播脚本与话题事件统一视觉与叙事风格。</li>
+            <li>数据闭环：以完播率、互动率、转化路径为指标，持续优化内容结构。</li>
+            <li>长期陪伴：以季度为单位规划内容日历，帮助品牌稳定积累资产。</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=70" alt="水多多传媒团队在会议室进行品牌内容策划与创意脑暴" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="block" id="services" aria-labelledby="services-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="services-title">水多多传媒的服务能力</h2>
+        <p>围绕品牌传播的完整链路，水多多传媒提供六个方向的核心服务，可单独承接，也可以组合成年度内容营销全案。</p>
+      </div>
+      <div class="service-grid">
+        <article class="service">
+          <div class="ico" aria-hidden="true">案</div>
+          <h3>品牌全案策划</h3>
+          <p>从品牌定位、价值主张到视觉语言与内容调性，输出可执行的全案文档，解决品牌表达模糊、传播资源分散的问题。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">视</div>
+          <h3>短视频内容制作</h3>
+          <p>覆盖脚本创作、场景搭建、拍摄与后期包装，产出符合平台节奏的竖屏短视频、品牌片与产品短片。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">播</div>
+          <h3>直播运营与代播</h3>
+          <p>直播间搭建、主播话术、选品节奏与流量承接方案，帮助品牌把直播从单次活动变成稳定的销售与沟通场域。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">营</div>
+          <h3>新媒体代运营</h3>
+          <p>账号定位、内容日历、发布与互动维护一体化运营，按月交付数据复盘，让品牌账号保持稳定更新频率与辨识度。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">公</div>
+          <h3>品牌公关与事件</h3>
+          <p>新品发布、节点活动与话题策划，结合媒体关系与内容分发，为品牌构建有层次的传播声量。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">数</div>
+          <h3>内容数据复盘</h3>
+          <p>以内容表现为基础建立指标看板，分析人群偏好与内容衰减规律，为下一阶段选题与投放提供依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="block" id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Projects</span>
+        <h2 id="cases-title">水多多传媒近期项目</h2>
+        <p>以下为水多多传媒在不同行业中的内容传播实践，点击标签可筛选关注的领域。</p>
+      </div>
+      <div class="filters" role="group" aria-label="项目类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="消费" aria-pressed="false">消费品牌</button>
+        <button class="chip" data-filter="文旅" aria-pressed="false">文旅目的地</button>
+        <button class="chip" data-filter="科技" aria-pressed="false">科技企业</button>
+        <button class="chip" data-filter="生活" aria-pressed="false">生活方式</button>
+      </div>
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-cat="消费">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="水多多传媒为饮品品牌拍摄的产品短视频画面与陈列场景" loading="lazy" width="800" height="500">
+            <span class="tag">消费品牌</span>
+          </div>
+          <div class="body">
+            <h3>新茶饮品牌「四季研究所」内容焕新</h3>
+            <p>以季节限定为内容主线，重构账号视觉与选题结构，三个月内完成产品短片与门店故事双线内容布局。</p>
+            <div class="meta"><span>短视频 · 账号代运营</span><span>2026.08</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="文旅">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=70" alt="水多多传媒拍摄的山水文旅目的地宣传画面" loading="lazy" width="800" height="500">
+            <span class="tag">文旅目的地</span>
+          </div>
+          <div class="body">
+            <h3>南屿湾文旅目的地年度传播</h3>
+            <p>结合四季景色与在地文化策划系列短片，配合达人内容分发，形成可长期复用的目的地内容资产。</p>
+            <div class="meta"><span>品牌片 · 事件策划</span><span>2026.06</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="科技">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="水多多传媒为科技企业制作的芯片与硬件产品内容画面" loading="lazy" width="800" height="500">
+            <span class="tag">科技企业</span>
+          </div>
+          <div class="body">
+            <h3>「恒芯科技」新品发布内容支持</h3>
+            <p>围绕技术价值做通俗化转译，输出产品短片、发布会物料与媒体通稿，让专业内容更容易被理解与转发。</p>
+            <div class="meta"><span>新品发布 · 公关传播</span><span>2026.05</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="水多多传媒为生活方式品牌拍摄的家居空间与陈列内容" loading="lazy" width="800" height="500">
+            <span class="tag">生活方式</span>
+          </div>
+          <div class="body">
+            <h3>家居品牌「木与光」直播间升级</h3>
+            <p>重新设计直播间场景与话术结构，梳理选品节奏与场次主题，让直播内容与品牌调性保持一致。</p>
+            <div class="meta"><span>直播运营 · 场景搭建</span><span>2026.04</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="消费">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=800&q=70" alt="水多多传媒拍摄的食品品牌包装与产品细节画面" loading="lazy" width="800" height="500">
+            <span class="tag">消费品牌</span>
+          </div>
+          <div class="body">
+            <h3>「禾野食品」节日节点内容营销</h3>
+            <p>以节日场景为切口策划系列内容，结合达人共创与话题互动，提升节庆周期内的内容讨论度。</p>
+            <div class="meta"><span>内容策划 · 达人共创</span><span>2026.02</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="文旅">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="水多多传媒拍摄的城市街区与夜间文旅场景" loading="lazy" width="800" height="500">
+            <span class="tag">文旅目的地</span>
+          </div>
+          <div class="body">
+            <h3>「夜行城市」街区系列短纪录片</h3>
+            <p>用人物故事串联街区夜景，形成可连续更新的内容栏目，带动在地消费与社交平台二次传播。</p>
+            <div class="meta"><span>短纪录片 · 栏目化运营</span><span>2025.12</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">暂未找到该类型项目，请切换其他标签查看水多多传媒的更多案例。</p>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="block" id="insights" aria-labelledby="insights-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insights</span>
+        <h2 id="insights-title">水多多传媒行业洞察</h2>
+        <p>内容环境变化很快，水多多传媒把日常观察整理成可读的笔记，供品牌方在选择传播方向时参考。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=70" alt="内容团队围坐分析短视频数据与传播趋势的场景" loading="lazy" width="1000" height="560">
+          <div class="body">
+            <h3>从「一条爆款」到「稳定内容力」：品牌内容资产的积累逻辑</h3>
+            <p>流量波动是内容行业常态，真正决定品牌传播效率的，是能否把偶发的高光时刻沉淀为可复用的内容方法。水多多传媒在项目复盘中观察到，稳定的更新节奏、统一视觉识别与清晰的选题边界，比追逐单一热点更能带来长期收益。品牌需要建立自己的内容台账：哪些题材反复验证有效、哪些表达方式形成辨识度、哪些渠道承担种草与转化功能。</p>
+            <p>当内容生产从临时任务变成日常机制，团队的角色也从执行者转向内容管理者。这也是水多多传媒在代运营服务中反复强调的部分——把每一次发布都当成一次小规模实验，用数据判断方向，而不是用感觉决定去留。</p>
+            <div class="meta" style="display:flex;justify-content:space-between;font-size:.78rem;color:#7c95a0;">
+              <span>内容策略 · 方法论</span><span>2026.11.18</span>
+            </div>
+          </div>
+        </article>
+        <div class="news-side">
+          <article class="news-item">
+            <h3>短剧化叙事进入品牌内容</h3>
+            <p>三分钟以内的连续剧情正在成为品牌讲产品故事的新形式，水多多传媒在多个项目中尝试以人物关系替代功能罗列。</p>
+            <time datetime="2026-10-29">2026.10.29</time>
+          </article>
+          <article class="news-item">
+            <h3>直播间里的内容感与销售节奏</h3>
+            <p>直播不只是价格场，也是内容场。场景、话术与主播状态共同决定用户停留时长，这是水多多传媒代播项目的重点。</p>
+            <time datetime="2026-10-12">2026.10.12</time>
+          </article>
+          <article class="news-item">
+            <h3>文旅传播中的在地叙事</h3>
+            <p>目的地内容需要具体的人与事，水多多传媒建议以真实生活场景为核心，弱化宣传语，强化可感知的细节。</p>
+            <time datetime="2026-09-25">2026.09.25</time>
+          </article>
+          <article class="news-item">
+            <h3>科技品牌如何说人话</h3>
+            <p>把参数转译为使用感受，把技术优势转译为生活场景，是水多多传媒服务科技客户时常用的内容路径。</p>
+            <time datetime="2026-09-03">2026.09.03</time>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="block" id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Team</span>
+        <h2 id="team-title">水多多传媒主创团队</h2>
+        <p>项目由核心主创直接参与，从前期策略到成片验收保持同一套判断标准。</p>
+      </div>
+      <div class="team-grid">
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="水多多传媒内容策略负责人林知远的半身肖像" loading="lazy" width="700" height="560">
+          <div class="body">
+            <span class="role">内容策略负责人</span>
+            <h3>林知远</h3>
+            <p>长期从事品牌内容策略与账号定位，擅长把抽象的品牌价值拆解为可执行的选题结构。</p>
+            <div class="actions">
+              <button class="act like" data-count="126" aria-pressed="false">👍 <span class="num">126</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act info" data-name="林知远" data-role="内容策略负责人" data-note="主导水多多传媒品牌全案与账号定位项目，关注内容结构与人群洞察。" aria-label="查看林知远的主创信息">人物信息</button>
+            </div>
+          </div>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=70" alt="水多多传媒影像导演陈屿的半身肖像" loading="lazy" width="700" height="560">
+          <div class="body">
+            <span class="role">影像导演</span>
+            <h3>陈屿</h3>
+            <p>负责短片与品牌片的现场拍摄与视听语言设计，对节奏、光感与真实情绪的捕捉要求严格。</p>
+            <div class="actions">
+              <button class="act like" data-count="98" aria-pressed="false">👍 <span class="num">98</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act info" data-name="陈屿" data-role="影像导演" data-note="负责水多多传媒短视频与品牌影像的导演工作，擅长生活化叙事的镜头表达。" aria-label="查看陈屿的主创信息">人物信息</button>
+            </div>
+          </div>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=70" alt="水多多传媒直播运营负责人周苒的半身肖像" loading="lazy" width="700" height="560">
+          <div class="body">
+            <span class="role">直播运营负责人</span>
+            <h3>周苒</h3>
+            <p>专注直播间场景搭建与话术体系，把内容感与销售节奏结合，帮助品牌建立稳定的直播表达。</p>
+            <div class="actions">
+              <button class="act like" data-count="141" aria-pressed="false">👍 <span class="num">141</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act info" data-name="周苒" data-role="直播运营负责人" data-note="负责水多多传媒直播代播项目的场次规划、主播培训与数据复盘。" aria-label="查看周苒的主创信息">人物信息</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head" style="margin:0 auto 2rem;text-align:center;">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于水多多传媒的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水多多传媒主要服务哪些类型的品牌？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>水多多传媒目前主要服务消费品牌、文旅目的地、科技企业与生活方式类客户。不同行业的内容重点差异较大，我们会先做一轮品牌与人群诊断，再决定是优先做短视频、直播还是全案传播。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个内容项目通常需要多长时间？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>单条短视频从脚本确认到成片通常在 7 至 10 个工作日；账号代运营以月为单位推进；品牌全案与年度传播则会拆分为策略期、执行期与复盘期三个阶段，整体周期约一到三个月起。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水多多传媒如何衡量内容效果？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们会同时关注内容指标与业务指标：完播率、互动率、粉丝增长反映内容质量，咨询量、进店率、转化路径反映传播价值。每个项目结束后会提供一份复盘文档，说明有效选题与需要调整的方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只做拍摄，不做策划吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。水多多传媒支持单项服务承接。不过如果品牌已有清晰的内容方向，我们仍会在拍摄前做一次简短的内容沟通，确保画面风格与账号整体调性不冲突。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作流程是怎样的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一般流程为：需求沟通、品牌与人群诊断、方案与报价确认、内容执行、阶段复盘。首次沟通不收取费用，方案阶段会根据项目复杂度提供明确的工作项与时间表。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2 id="contact-title">和水多多传媒聊聊你的品牌</h2>
+          <p>如果你正在为内容更新频率、账号辨识度或直播转化发愁，可以留下联系方式。水多多传媒会在两个工作日内回复，并给出初步的内容建议。</p>
+          <p style="margin-bottom:0;">合作邮箱：hello@shuiduoduo-media.cn<br>工作时间：周一至周五 09:30 – 18:30</p>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <label for="cname">称呼</label>
+          <input id="cname" name="name" type="text" placeholder="如何称呼你" autocomplete="name">
+          <label for="cphone">联系方式</label>
+          <input id="cphone" name="contact" type="text" placeholder="手机号或邮箱" autocomplete="email">
+          <button class="btn btn-primary" type="submit">提交咨询</button>
+          <p class="form-tip" id="formTip" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>水多多传媒</h3>
+        <p>水多多传媒以内容营销与品牌传播为核心，提供短视频制作、内容策划、直播运营与新媒体代运营服务，帮助品牌建立稳定而清晰的内容表达。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-links">
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#cases">项目案例</a></li>
+          <li><a href="#insights">行业洞察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul class="foot-links">
+          <li><a href="mailto:hello@shuiduoduo-media.cn">hello@shuiduoduo-media.cn</a></li>
+          <li><a href="#contact">合作咨询入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 水多多传媒 · 内容营销与品牌传播</span>
+      <span>本页信息用于品牌展示，具体合作以双方确认方案为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalName">主创信息</h3>
+    <p id="modalRole" style="color:var(--accent);font-weight:600;"></p>
+    <p id="modalNote"></p>
+    <ul class="modal-meta">
+      <li><b>所属机构：</b>水多多传媒</li>
+      <li><b>协作方式：</b>项目制参与，可参与前期策略沟通</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* case filter */
+  var chips = document.querySelectorAll('.chip');
+  var cases = document.querySelectorAll('#caseGrid .case');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cases.forEach(function(item){
+        var ok = (f === 'all') || (item.getAttribute('data-cat') === f);
+        item.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      noResult.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        numEl.textContent = base;
+        btn.setAttribute('aria-pressed','false');
+        btn.style.removeProperty('font-weight');
+      }else{
+        numEl.textContent = base + 1;
+        btn.setAttribute('aria-pressed','true');
+        toast('已为这位主创点赞');
+      }
+    });
+  });
+
+  /* favorites */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        toast('已收藏这位主创的信息');
+      }
+    });
+  });
+
+  /* info modal */
+  var modal = document.getElementById('infoModal');
+  var modalName = document.getElementById('modalName');
+  var modalRole = document.getElementById('modalRole');
+  var modalNote = document.getElementById('modalNote');
+  var lastFocus = null;
+  function openModal(btn){
+    lastFocus = btn;
+    modalName.textContent = btn.getAttribute('data-name') || '主创信息';
+    modalRole.textContent = btn.getAttribute('data-role') || '';
+    modalNote.textContent = btn.getAttribute('data-note') || '';
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('.act.info').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn); });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = null;
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* contact form feedback */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var contact = document.getElementById('cphone').value.trim();
+    var tip = document.getElementById('formTip');
+    if(!name){
+      tip.textContent = '请填写你的称呼。';
+      document.getElementById('cname').focus();
+      return;
+    }
+    if(!contact){
+      tip.textContent = '请填写手机号或邮箱，方便我们回复。';
+      document.getElementById('cphone').focus();
+      return;
+    }
+    tip.textContent = '已收到你的咨询，水多多传媒将在两个工作日内联系你。';
+    toast('咨询已提交，感谢你的信任');
+    form.reset();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"水多多传媒",
+  "alternateName":"水多多传媒内容营销与品牌传播",
+  "description":"水多多传媒专注内容营销与品牌传播，提供短视频制作、内容策划、直播运营、新媒体代运营与品牌公关服务。",
+  "url":"https://www.shuiduoduo-media.cn/",
+  "email":"hello@shuiduoduo-media.cn",
+  "foundingDate":"2017",
+  "areaServed":"CN",
+  "knowsAbout":["内容营销","品牌传播","短视频制作","直播运营","新媒体代运营"],
+  "employee":[
+    {"@type":"Person","name":"林知远","jobTitle":"内容策略负责人"},
+    {"@type":"Person","name":"陈屿","jobTitle":"影像导演"},
+    {"@type":"Person","name":"周苒","jobTitle":"直播运营负责人"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"水多多传媒",
+  "url":"https://www.shuiduoduo-media.cn/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shuiduoduo-media.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
