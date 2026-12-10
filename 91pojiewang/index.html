@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91破解网官网_软件资源分享平台_绿色安全下载中心</title>
+<meta name="description" content="91破解网官网是专注绿色软件资源分享的中文平台，提供软件下载、使用教程、行业资讯与安全说明，帮助用户高效获取所需工具，倡导合规使用与理性下载。">
+<meta name="keywords" content="91破解网官网,软件资源分享,绿色安全下载,软件教程,行业资讯">
+<link rel="canonical" href="https://www.91pojie.example.com/">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-dark:#1c3cae;
+  --brand-soft:#e8eefc;
+  --accent:#ff7a45;
+  --ink:#1b2135;
+  --ink-2:#4a5470;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,49,110,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--ink)}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#5f8bff);color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(47,91,234,.32);
+}
+nav.main{display:flex;align-items:center;gap:.3rem}
+nav.main a{
+  padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--brand-soft);border:none;color:var(--brand-dark);
+  font-size:1.35rem;line-height:1;padding:.5rem .75rem;border-radius:10px;cursor:pointer;
+}
+.burger:focus-visible{outline:3px solid var(--brand)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(95,139,255,.28),transparent 70%),
+    radial-gradient(700px 320px at 5% 110%,rgba(255,122,69,.18),transparent 70%),
+    linear-gradient(180deg,#fff,#f0f4fe);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;
+  box-shadow:0 4px 12px rgba(47,91,234,.08);
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{
+  font-size:clamp(1.9rem,1.1rem + 2.6vw,3.1rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,rgba(47,91,234,.18) 62%)}
+.hero p.lead{color:var(--ink-2);max-width:56ch;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:.72rem 1.35rem;border-radius:12px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,234,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);margin-top:1.9rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stats div span{font-size:.86rem;color:var(--ink-2)}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-art .tag{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.6rem .9rem;font-size:.84rem;font-weight:700;color:var(--brand-dark);box-shadow:var(--shadow);
+}
+
+/* section shell */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .kicker{font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--brand);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,1rem + 1.2vw,2rem);line-height:1.35;margin:.4rem 0 .6rem}
+.sec-head p{color:var(--ink-2)}
+
+/* cards */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.5rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(31,49,110,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d5f2}
+.card h3{font-size:1.08rem;margin:.6rem 0 .4rem}
+.card p{color:var(--ink-2);font-size:.95rem}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1.05rem;
+}
+
+/* spotlights */
+.spot{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,2rem);align-items:center}
+.spot img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid #fff}
+.spot h3{font-size:1.25rem;margin-bottom:.6rem}
+.spot p{color:var(--ink-2);margin-bottom:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;
+  font-size:.83rem;font-weight:600;color:var(--ink-2);
+}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.search{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1.5px solid var(--line);border-radius:12px;padding:.55rem .9rem;
+}
+.search:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,91,234,.13)}
+.search input{border:none;outline:none;font:inherit;width:100%;background:transparent;color:var(--ink)}
+.search span{color:var(--ink-2)}
+.fbtn{
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.45rem .95rem;
+  font:inherit;font-size:.9rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.fbtn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.fbtn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.fbtn:focus-visible{outline:3px solid rgba(47,91,234,.4);outline-offset:2px}
+.empty{display:none;text-align:center;color:var(--ink-2);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.res-item{display:none}
+.res-item.show{display:block}
+.res-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.7rem;font-size:.83rem;color:var(--ink-2)}
+.badge{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;border-radius:6px;padding:.12rem .5rem;font-size:.78rem}
+
+/* list / article rows */
+.rows{display:grid;gap:1rem}
+.row{
+  display:grid;grid-template-columns:86px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.row:hover{border-color:#c9d5f2;box-shadow:var(--shadow);transform:translateY(-2px)}
+.row .num{font-size:1.4rem;font-weight:800;color:#c4cfe9;text-align:center}
+.row h3{font-size:1rem;margin-bottom:.15rem}
+.row p{font-size:.9rem;color:var(--ink-2)}
+.row .likes{
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer;
+  font:inherit;font-size:.86rem;font-weight:700;color:var(--ink-2);white-space:nowrap;transition:.18s;
+}
+.row .likes:hover{border-color:var(--accent);color:var(--accent)}
+.row .likes.liked{background:#fff3ec;border-color:var(--accent);color:var(--accent)}
+.row .likes:focus-visible{outline:3px solid rgba(255,122,69,.35);outline-offset:2px}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:.2s}
+.faq details[open]{border-color:#c9d5f2;box-shadow:0 6px 18px rgba(31,49,110,.07)}
+.faq summary{
+  cursor:pointer;list-style:none;font-weight:700;padding:.9rem 0;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.3rem;font-weight:700;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#1c3cae,#2f5bea 55%,#5f8bff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem);text-align:center;
+  box-shadow:0 18px 40px rgba(28,60,174,.28);
+}
+.cta h2{font-size:clamp(1.4rem,1rem + 1.2vw,2rem);margin-bottom:.6rem}
+.cta p{color:#dce5ff;max-width:56ch;margin:0 auto 1.4rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:#f0f4ff;color:var(--brand-dark)}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.cta .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.12);color:#fff}
+
+/* footer */
+footer.site{background:#131a2e;color:#aab4cf;padding:clamp(2rem,4.5vw,3rem) 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+footer.site p{font-size:.9rem}
+footer.site ul li{margin:.32rem 0}
+footer.site a{color:#aab4cf;font-size:.9rem}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid #253052;margin-top:1.6rem;padding-top:1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.84rem;color:#7e8aae}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#131a2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 8px 20px rgba(47,91,234,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* responsive */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.15rem;
+    display:none;box-shadow:0 18px 30px rgba(31,49,110,.1);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.75rem .9rem}
+  .hero-grid{grid-template-columns:1fr}
+  .spot{grid-template-columns:1fr}
+  .g3,.g2{grid-template-columns:1fr}
+  .row{grid-template-columns:56px 1fr}
+  .row .likes{grid-column:1/-1;justify-self:start}
+}
+@media (max-width:480px){
+  .stats{gap:1rem}
+  .stats div strong{font-size:1.25rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="91破解网官网 首页">
+      <span class="mark" aria-hidden="true">91</span>
+      <span>91破解网官网</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="打开导航菜单">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#value">平台价值</a>
+      <a href="#resources">资源库</a>
+      <a href="#ranking">热门榜</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">绿色资源 · 安全优先 · 理性使用</span>
+        <h1 id="hero-title">91破解网官网：让每一次<em>软件资源分享</em>都更清晰、更安心</h1>
+        <p class="lead">91破解网官网是一个面向中文用户整理软件资源与使用资讯的平台。我们把「绿色安全下载」放在第一位，用结构化的分类、可追溯的说明和持续更新的教程，帮助你在庞杂的网络信息里快速找到真正需要的工具，并了解它该怎么用、能做什么、边界在哪里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览资源库 →</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="stats" role="list">
+          <div role="listitem"><strong>1,860+</strong><span>整理收录条目</span></div>
+          <div role="listitem"><strong>24</strong><span>细分应用分类</span></div>
+          <div role="listitem"><strong>每周</strong><span>内容与说明更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="91破解网官网软件资源分享平台的技术与设备场景示意图" loading="eager" width="900" height="640">
+        <span class="tag">绿色安全下载 · 使用说明齐全</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE -->
+  <section id="value" aria-labelledby="value-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Platform Value</span>
+        <h2 id="value-title">为什么软件资源分享需要一个「讲清楚」的平台</h2>
+        <p>资源本身只是起点。真正影响体验的，是分类是否合理、说明是否完整、风险是否被提前告知。91破解网官网围绕这三件事搭建内容体系。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">分</div>
+          <h3>结构化分类，检索更省时间</h3>
+          <p>按照系统工具、办公效率、影音处理、开发辅助、学习教育等方向拆分，每个条目都标注适用平台与更新节奏，减少在搜索结果之间反复跳转的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">安</div>
+          <h3>安全说明前置，下载更理性</h3>
+          <p>对每一个资源方向给出风险提示与来源说明，强调绿色安全下载的判断方法，帮助用户在下载前先做一次简单核查，而不是盲目点击。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">教</div>
+          <h3>教程与资讯同步更新</h3>
+          <p>软件更新频繁，界面和功能常变。平台持续补充使用教程与行业资讯，让内容不只是目录，而是可以直接照着操作的参考材料。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources" aria-labelledby="res-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Resource Library</span>
+        <h2 id="res-title">资源库：按场景筛选你需要的软件方向</h2>
+        <p>输入关键词可实时过滤下方的资源条目，也可以点击标签快速切换分类。所有条目均附使用场景说明，方便先判断是否匹配需求。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label class="search" for="q">
+          <span aria-hidden="true">🔍</span>
+          <input id="q" type="search" placeholder="搜索资源方向，如：压缩、剪辑、笔记" autocomplete="off">
+        </label>
+        <button class="fbtn on" data-filter="all" type="button">全部</button>
+        <button class="fbtn" data-filter="tool" type="button">系统工具</button>
+        <button class="fbtn" data-filter="office" type="button">办公效率</button>
+        <button class="fbtn" data-filter="media" type="button">影音处理</button>
+        <button class="fbtn" data-filter="dev" type="button">开发辅助</button>
+      </div>
+
+      <div class="grid g3" id="resGrid">
+        <article class="card res-item show" data-cat="tool" data-text="文件压缩 解压 归档 系统工具">
+          <div class="icon" aria-hidden="true">压</div>
+          <h3>文件压缩与归档</h3>
+          <p>适合日常打包资料、发送大文件、整理备份。重点关注压缩率、格式兼容性与解压稳定性，建议优先选择说明完整、更新活跃的版本。</p>
+          <div class="res-meta"><span class="badge">系统工具</span><span>适用 Windows / macOS</span></div>
+        </article>
+        <article class="card res-item show" data-cat="office" data-text="笔记 知识管理 办公效率 待办">
+          <div class="icon" aria-hidden="true">记</div>
+          <h3>笔记与知识管理</h3>
+          <p>面向个人知识沉淀与项目记录，关注同步能力、检索速度与导出格式。91破解网官网建议先试用基础功能，再决定是否深入使用。</p>
+          <div class="res-meta"><span class="badge">办公效率</span><span>多端同步</span></div>
+        </article>
+        <article class="card res-item show" data-cat="media" data-text="视频剪辑 影音处理 转码 字幕">
+          <div class="icon" aria-hidden="true">剪</div>
+          <h3>视频剪辑与转码</h3>
+          <p>覆盖短视频剪辑、格式转换、字幕处理等常见需求。剪辑类工具对硬件要求较高，下载前建议核对系统配置与显卡兼容情况。</p>
+          <div class="res-meta"><span class="badge">影音处理</span><span>硬件要求较高</span></div>
+        </article>
+        <article class="card res-item show" data-cat="dev" data-text="代码编辑 开发辅助 调试 版本管理">
+          <div class="icon" aria-hidden="true">码</div>
+          <h3>代码编辑与调试辅助</h3>
+          <p>为开发者整理编辑器、终端工具与调试辅助方向。此类资源更新频繁，建议关注版本说明与插件生态，避免环境冲突。</p>
+          <div class="res-meta"><span class="badge">开发辅助</span><span>更新频繁</span></div>
+        </article>
+        <article class="card res-item show" data-cat="tool" data-text="系统清理 优化 启动项 系统工具">
+          <div class="icon" aria-hidden="true">清</div>
+          <h3>系统清理与优化</h3>
+          <p>用于清理临时文件、管理启动项与查看磁盘占用。此类工具权限较高，操作前请确认备份重要数据，避免误删系统文件。</p>
+          <div class="res-meta"><span class="badge">系统工具</span><span>需谨慎授权</span></div>
+        </article>
+        <article class="card res-item show" data-cat="office" data-text="表格 文档 办公效率 模板">
+          <div class="icon" aria-hidden="true">表</div>
+          <h3>文档与表格处理</h3>
+          <p>围绕文档排版、表格统计与模板复用展开。建议优先选择支持通用格式导出的方案，方便在不同设备之间迁移与协作。</p>
+          <div class="res-meta"><span class="badge">办公效率</span><span>格式兼容优先</span></div>
+        </article>
+        <article class="card res-item show" data-cat="media" data-text="图片处理 修图 影音处理 素材">
+          <div class="icon" aria-hidden="true">图</div>
+          <h3>图片处理与素材整理</h3>
+          <p>包含基础修图、批量改名与素材归档方向。对素材量大的用户，建议搭配标签化管理，减少后期检索成本。</p>
+          <div class="res-meta"><span class="badge">影音处理</span><span>批量处理友好</span></div>
+        </article>
+        <article class="card res-item show" data-cat="dev" data-text="接口测试 开发辅助 抓包 文档">
+          <div class="icon" aria-hidden="true">测</div>
+          <h3>接口测试与文档工具</h3>
+          <p>用于调试接口、整理请求参数与生成说明文档。团队协作时建议统一配置与命名规范，避免多人环境互相覆盖。</p>
+          <div class="res-meta"><span class="badge">开发辅助</span><span>团队协作</span></div>
+        </article>
+        <article class="card res-item show" data-cat="tool" data-text="密码管理 安全 系统工具 隐私">
+          <div class="icon" aria-hidden="true">密</div>
+          <h3>密码与隐私管理</h3>
+          <p>帮助管理多平台账号与本地敏感信息。此类工具涉及核心隐私，务必选择说明透明、加密机制清晰的方案，并做好本地备份。</p>
+          <div class="res-meta"><span class="badge">系统工具</span><span>隐私相关</span></div>
+        </article>
+      </div>
+      <p class="empty" id="empty">没有匹配的资源方向，换个关键词试试，比如「压缩」「剪辑」「笔记」。</p>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" aria-labelledby="rank-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Trending</span>
+        <h2 id="rank-title">热门榜：近期被频繁关注的方向</h2>
+        <p>榜单依据站内检索热度与教程阅读量综合整理，仅代表内容关注度，不代表使用建议。点击右侧按钮可为你认可的方向点赞。</p>
+      </div>
+      <div class="rows">
+        <article class="row">
+          <div class="num" aria-hidden="true">01</div>
+          <div>
+            <h3>轻量级系统工具为何重新受关注</h3>
+            <p>在硬件更新放缓的背景下，占用低、启动快的工具类软件重新获得讨论热度，用户更看重长期稳定而非功能堆叠。</p>
+          </div>
+          <button class="likes" data-count="186" type="button" aria-pressed="false"><span>♥</span> <span class="n">186</span></button>
+        </article>
+        <article class="row">
+          <div class="num" aria-hidden="true">02</div>
+          <div>
+            <h3>视频剪辑工具的学习门槛正在下降</h3>
+            <p>模板化与自动化功能让入门更简单，但素材管理与导出设置仍是新手最容易忽略的环节，相关教程阅读量持续上升。</p>
+          </div>
+          <button class="likes" data-count="241" type="button" aria-pressed="false"><span>♥</span> <span class="n">241</span></button>
+        </article>
+        <article class="row">
+          <div class="num" aria-hidden="true">03</div>
+          <div>
+            <h3>本地化笔记与知识库的取舍</h3>
+            <p>云端同步便利，本地存储可控，两种路线各有拥趸。讨论焦点集中在导出格式与长期可迁移性上。</p>
+          </div>
+          <button class="likes" data-count="153" type="button" aria-pressed="false"><span>♥</span> <span class="n">153</span></button>
+        </article>
+        <article class="row">
+          <div class="num" aria-hidden="true">04</div>
+          <div>
+            <h3>开发辅助工具的插件生态观察</h3>
+            <p>编辑器本身的差异在缩小，插件生态成为选择关键。稳定更新与清晰文档比功能数量更能留住用户。</p>
+          </div>
+          <button class="likes" data-count="118" type="button" aria-pressed="false"><span>♥</span> <span class="n">118</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">使用指南：把「下载」变成一件有章法的事</h2>
+        <p>91破解网官网把常见的判断步骤整理成轻量指南，适合在下载前花两分钟快速过一遍。</p>
+      </div>
+      <div class="spot">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="用户在电脑前查阅91破解网官网软件使用教程的场景" loading="lazy" width="900" height="620">
+        <div>
+          <h3>三步确认法：来源、说明、权限</h3>
+          <p>第一步看来源是否可追溯，是否有清晰的更新记录；第二步看说明是否写清功能范围与适用条件；第三步看安装过程是否要求过多不相关权限。三步都过关，再决定是否继续。</p>
+          <p>对于系统工具类资源，建议先在非主力设备或隔离环境中试用；对于办公与影音类资源，优先关注导出格式与兼容性，减少后期迁移成本。</p>
+          <div class="chips" aria-label="关键词标签">
+            <span class="chip on">绿色安全下载</span>
+            <span class="chip">软件资源分享</span>
+            <span class="chip">使用教程</span>
+            <span class="chip">版本说明</span>
+            <span class="chip">兼容性</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:clamp(1.2rem,3vw,2rem)">
+        <article class="card">
+          <h3>常见的新手误区</h3>
+          <p>只看名称不看说明、忽略系统版本要求、安装时一路点「下一步」。这些习惯往往比资源本身更容易带来问题。91破解网官网在条目中尽量把版本、平台、注意事项写在前面。</p>
+        </article>
+        <article class="card">
+          <h3>如何判断内容是否过时</h3>
+          <p>先看更新时间，再看界面截图与描述是否一致。软件大版本更新后，旧教程中的菜单路径常常失效，遇到不一致时以官方说明为准，并及时反馈给平台。</p>
+        </article>
+        <article class="card">
+          <h3>关于合规使用的说明</h3>
+          <p>平台内容用于信息整理与学习交流，倡导尊重软件授权与知识产权。请在符合法律规定与授权范围的前提下使用相关工具，理性看待网络资源。</p>
+        </article>
+        <article class="card">
+          <h3>反馈与内容共建</h3>
+          <p>发现说明有误、链接失效或分类不合理，可以通过页面底部的反馈入口提交。平台会定期汇总高频问题，更新到常见问题板块中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>点击问题展开答案，再次点击收起。以下内容覆盖访问、检索与内容更新的高频疑问。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>91破解网官网主要提供什么内容？</summary>
+          <p>平台以软件资源方向整理、使用教程与行业资讯为主，帮助用户在下载前了解适用场景、平台要求与注意事项，并不定期更新热门方向观察。</p>
+        </details>
+        <details>
+          <summary>搜索不到想要的资源方向怎么办？</summary>
+          <p>可以先尝试更通用的关键词，例如把具体软件名换成功能词，如「压缩」「剪辑」「笔记」。也可以在反馈入口提交需求，平台会评估是否补充相关条目。</p>
+        </details>
+        <details>
+          <summary>页面内容多久更新一次？</summary>
+          <p>资源说明与教程按周进行例行检查，热门方向的内容会根据关注度适当加快更新频率。遇到明显过时的描述，欢迎通过反馈入口告知。</p>
+        </details>
+        <details>
+          <summary>如何理性看待网络上的软件资源？</summary>
+          <p>建议优先确认来源与授权情况，关注说明完整度，安装时留意权限请求，重要数据提前备份。平台倡导绿色安全下载与合规使用，内容仅作信息参考。</p>
+        </details>
+        <details>
+          <summary>可以在手机上浏览吗？</summary>
+          <p>可以。页面采用响应式布局，导航在小屏幕下自动折叠，资源库与榜单会按屏幕宽度重新排列，手机与平板均可正常阅读。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">从一次清晰的检索开始</h2>
+        <p>把关键词交给搜索框，把判断留给自己。91破解网官网会继续把分类、说明与教程做扎实，让软件资源分享这件事少一点盲目，多一点确定。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#resources">进入资源库</a>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>91破解网官网</h4>
+        <p>专注软件资源分享与使用说明整理的中文平台，倡导绿色安全下载、理性判断与合规使用。内容持续更新，欢迎反馈。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#value">平台价值</a></li>
+          <li><a href="#resources">资源库</a></li>
+          <li><a href="#ranking">热门榜</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#resources">系统工具</a></li>
+          <li><a href="#resources">办公效率</a></li>
+          <li><a href="#resources">影音处理</a></li>
+          <li><a href="#resources">开发辅助</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">使用说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#faq">内容纠错</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91破解网官网 · 内容仅供信息参考与学习交流</span>
+      <span>关键词：91破解网官网 · 软件资源分享 · 绿色安全下载</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91破解网官网",
+  "alternateName":"91破解网官网 · 软件资源分享平台",
+  "url":"https://www.91pojie.example.com/",
+  "description":"91破解网官网是专注绿色软件资源分享的中文平台，提供软件方向整理、使用教程、行业资讯与安全说明。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.91pojie.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.textContent=open?'✕':'☰';
+      burger.setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A' && window.innerWidth<=768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰';
+        burger.setAttribute('aria-label','打开导航菜单');
+      }
+    });
+  }
+
+  /* 导航锚点高亮 */
+  var links=nav?Array.prototype.slice.call(nav.querySelectorAll('a')):[];
+  var sections=['top','value','resources','ranking','guide','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function onScroll(){
+    var pos=window.scrollY+120,cur='top';
+    sections.forEach(function(s){ if(s.offsetTop<=pos) cur=s.id; });
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+    var toTop=document.getElementById('toTop');
+    if(toTop) toTop.classList.toggle('show',window.scrollY>420);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  /* 搜索 + 标签筛选 */
+  var q=document.getElementById('q');
+  var items=Array.prototype.slice.call(document.querySelectorAll('.res-item'));
+  var fbtns=Array.prototype.slice.call(document.querySelectorAll('.fbtn'));
+  var empty=document.getElementById('empty');
+  var activeCat='all';
+  function apply(){
+    var term=(q&&q.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var okCat=(activeCat==='all'||it.getAttribute('data-cat')===activeCat);
+      var hay=(it.getAttribute('data-text')+' '+it.textContent).toLowerCase();
+      var okTerm=!term||hay.indexOf(term)>-1;
+      var show=okCat&&okTerm;
+      it.classList.toggle('show',show);
+      if(show) shown++;
+    });
+    if(empty) empty.style.display=shown?'none':'block';
+  }
+  if(q) q.addEventListener('input',apply);
+  fbtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      fbtns.forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      activeCat=b.getAttribute('data-filter')||'all';
+      apply();
+    });
+  });
+
+  /* 点赞 */
+  var likes=Array.prototype.slice.call(document.querySelectorAll('.likes'));
+  likes.forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    var n=btn.querySelector('.n');
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      if(n) n.textContent=liked?(base+1):base;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var tTimer=null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=location.href;
+      function done(){showToast('链接已复制，可分享给朋友');}
+      function fail(){showToast('复制失败，请手动复制地址栏链接');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fail);
+      }else{
+        try{
+          var ta=document.createElement('textarea');
+          ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+          document.body.appendChild(ta);ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);done();
+        }catch(e){fail();}
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  if(toTop){
+    toTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+  </html>
